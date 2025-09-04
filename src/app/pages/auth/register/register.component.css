@@ -1,0 +1,148 @@
+h2 {
+  text-align: center;
+  font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+  color: #b33a3a;
+  font-size: 2.3rem;
+  margin: 36px 0 28px 0;
+  letter-spacing: 0.02em;
+  animation: fadeSlideDown 0.9s ease forwards;
+}
+
+form {
+  max-width: 360px;
+  margin: 0 auto 36px auto;
+  padding: 24px 28px 28px 28px;
+  background: linear-gradient(120deg, #fff5f5 70%, #ffefef 100%);
+  border-radius: 20px;
+  box-shadow: 0 8px 38px 0 rgba(179,58,58,0.16);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  animation: fadeSlideUp 1s ease forwards;
+}
+
+label {
+  font-size: 1.05rem;
+  color: #8e2d2d;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  padding: 14px 18px;
+  border-radius: 14px;
+  border: 2.5px solid #f0b0b0;
+  font-size: 1.1em;
+  outline-offset: 3px;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  transition: border-color 0.28s ease, box-shadow 0.26s ease;
+  background-color: #fff;
+  color: #6d2525;
+  box-shadow: 0 1px 6px 0 #b537371a;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+  border-color: #b33a3a;
+  box-shadow: 0 0 8px 3px #b33a3a88;
+}
+
+button[type="submit"] {
+  margin-top: 14px;
+  background: linear-gradient(92deg, #b33a3a 72%, #db6565 110%);
+  color: white;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-weight: 700;
+  font-size: 1.14rem;
+  padding: 14px 0;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  box-shadow: 0 3px 10px 0 rgba(179,58,58,0.22);
+  transition: background 0.25s ease, transform 0.15s ease, box-shadow 0.25s ease;
+}
+
+button[type="submit"]:hover:not(:disabled),
+button[type="submit"]:focus:not(:disabled) {
+  background: linear-gradient(92deg, #db6565 75%, #b33a3a 110%);
+  transform: scale(1.06);
+  box-shadow: 0 6px 20px 0 rgba(179,58,58,0.3);
+  outline: none;
+}
+
+button[type="submit"]:disabled {
+  background: #d9a5a5aa;
+  color: #f2dedecc;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+p {
+  font-size: 0.94rem;
+  text-align: center;
+  color: #a24949;
+  margin-top: 18px;
+}
+
+p a {
+  color: #b13a3a;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.22s ease;
+}
+
+p a:hover,
+p a:focus {
+  color: rgb(0, 0, 0);
+  outline: none;
+}
+
+@media (max-width: 480px) {
+  form {
+    max-width: 90vw;
+    padding: 18px 18px 22px 18px;
+    border-radius: 16px;
+  }
+  h2 {
+    font-size: 1.75rem;
+    margin-bottom: 20px;
+  }
+  input[type="text"],
+  input[type="email"],
+  input[type="password"] {
+    font-size: 1rem;
+    padding: 12px 14px;
+    border-radius: 12px;
+  }
+  button[type="submit"] {
+    font-size: 1.05rem;
+    padding: 12px 0;
+    border-radius: 16px;
+  }
+}
+
+/* Animations */
+@keyframes fadeSlideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

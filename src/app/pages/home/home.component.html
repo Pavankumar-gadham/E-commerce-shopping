@@ -1,0 +1,120 @@
+<h2 class="category-title" *ngIf="currentCategory">
+  {{ currentCategory | titlecase }} Collection
+</h2>
+
+<div class="promo-banner" *ngIf="!currentCategory">
+  Get 15% off on your first order
+</div>
+
+<section class="hero" *ngIf="!currentCategory">
+  <div class="overlay"></div>
+
+  <!-- Hero Content -->
+  <div class="hero-content">
+    <h1>Timeless Fashion for the Modern Wardrobe</h1>
+    <p>
+      Discover timeless fashion for Men, Women, and Kids – crafted for comfort, designed for confidence.
+    </p>
+    <button routerLink="/men" class="hero-btn">Explore the Collection</button>
+
+    <!-- Search Bar -->
+    <<div class="category-search" *ngIf="currentCategory">
+  <app-search-bar (search)="onSearch($event)"></app-search-bar>
+</div>
+  </div>
+</section>
+
+<div class="product-list" *ngIf="filteredProducts.length > 0">
+  <div *ngFor="let product of filteredProducts" class="product-card">
+    <img [src]="product.image" alt="{{ product.name }}" class="product-img" />
+    <div class="product-info">
+      <h3>{{ product.name }}</h3>
+      <p class="category">Category: {{ product.category }}</p>
+      <p *ngIf="product.description" class="description">{{ product.description }}</p>
+      <p class="price">₹{{ product.price }}</p>
+      <div class="buttons">
+        <button (click)="addToCart(product)">Add to Cart</button>
+        <button (click)="addToWishlist(product)">Add to Wishlist</button>
+      </div>
+    </div>
+  </div>
+</div>
+<br>
+<br>
+
+<div class="categories-section" *ngIf="!currentCategory">
+  <h2>Our Categories</h2>
+  <p>Explore a wide range of styles, handpicked to suit every taste and need.</p>
+
+  <div class="categories-container">
+    <!-- Mens Wear -->
+    <div class="category-card">
+      <img src="assets/images/menwear.jpg" alt="Mens Wear" />
+      <div class="category-info">
+        <h3>Mens Wear</h3>
+        <a routerLink="/men">Shop Now</a>
+      </div>
+    </div>
+
+    <!-- Womens Wear -->
+    <div class="category-card">
+      <img src="assets/images/womenwear.jpg" alt="Womens Wear" />
+      <div class="category-info">
+        <h3>Womens Wear</h3>
+        <a routerLink="/women">Shop Now</a>
+      </div>
+    </div>
+
+    <!-- Kids Wear -->
+    <div class="category-card">
+      <img src="assets/images/kidswear.jpg" alt="Mens Wear" />
+      <div class="category-info">
+        <h3>Mens Wear</h3>
+        <a routerLink="/men">Shop Now</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="image-row" *ngIf="!currentCategory">
+  <div class="image-card">
+    <img src="assets/images/coat-men.jpg" alt="Men Fashion" />
+  </div>
+  <div class="image-card">
+    <img src="assets/images/image1.jpg" alt="Women Fashion" />
+  </div>
+  <div class="image-card">
+    <img src="assets/images/image2.jpg" alt="Trendy Look" />
+  </div>
+  <div class="image-card">
+    <img src="assets/images/image3.jpg" alt="Kids Fashion" />
+  </div>
+</div>
+
+<div class="features-section" *ngIf="!currentCategory">
+  <div class="feature-card">
+    <i class="fas fa-truck"></i>
+    <h3>Free Standard Delivery</h3>
+    <p>On all Orders Over $100</p>
+  </div>
+
+  <div class="feature-card">
+    <i class="fas fa-box"></i>
+    <h3>Quick Delivery</h3>
+    <p>Delivery within 3 Days across US</p>
+  </div>
+
+  <div class="feature-card">
+    <i class="fas fa-credit-card"></i>
+    <h3>Secure Payments</h3>
+    <p>Secure Payment Methods</p>
+  </div>
+
+  <div class="feature-card">
+    <i class="fas fa-headset"></i>
+    <h3>Top Rated Customer Service</h3>
+    <p>Quick Responses & Solutions</p>
+  </div>
+</div>
+
+<app-footer></app-footer>

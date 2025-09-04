@@ -1,0 +1,53 @@
+<nav class="navbar">
+  <!-- Logo -->
+  <div class="logo" (click)="goHome()">
+    <a routerLink="/home">
+    <img src="assets/images/logos.png" alt="Velora Logo" />
+    </a>
+  </div>
+
+  <!-- Hamburger Menu (mobile only) -->
+  <div class="hamburger" (click)="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <!-- Navigation Links -->
+  <ul class="nav-links" [class.active]="isMenuOpen">
+    <li><a routerLink="/home" (click)="closeMenu()">Home</a></li>
+    <li><a routerLink="/men" (click)="closeMenu()">Men</a></li>
+    <li><a routerLink="/women" (click)="closeMenu()">Women</a></li>
+    <li><a routerLink="/kids" (click)="closeMenu()">Kids</a></li>
+
+ <!-- Cart -->
+    <li *ngIf="authService.isLoggedIn()" class="nav-item">
+      <a routerLink="/cart" (click)="closeMenu()" class="icon-link">
+        Cart
+        <i class="fas fa-shopping-cart"></i>
+        <span class="badge" *ngIf="cartCount > 0">{{ cartCount }}</span>
+      </a>
+    </li>
+
+    <!-- Wishlist -->
+    <li *ngIf="authService.isLoggedIn()" class="nav-item">
+      <a routerLink="/wishlist" (click)="closeMenu()" class="icon-link">
+        Wishlist
+        <i class="fas fa-heart"></i>
+        <span class="badge" *ngIf="wishlistCount > 0">{{ wishlistCount }}</span>
+      </a>
+    </li>
+
+    <li *ngIf="authService.isLoggedIn()">
+      <a routerLink="/my-orders" (click)="closeMenu()">My Orders</a>
+    </li>
+
+    <!-- Auth Buttons -->
+    <li *ngIf="!authService.isLoggedIn()">
+      <button routerLink="/login" class="auth-btn" (click)="closeMenu()">Login</button>
+    </li>
+    <li *ngIf="authService.isLoggedIn()">
+      <button (click)="logout(); closeMenu()" class="auth-btn">Logout</button>
+    </li>
+  </ul>
+</nav>

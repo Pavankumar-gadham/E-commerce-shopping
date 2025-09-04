@@ -1,0 +1,16 @@
+<h2 class="orders-title">📦 My Orders</h2>
+
+<div *ngIf="orders.length === 0" class="empty-orders">
+  <p>You have not placed any orders yet.</p>
+</div>
+
+<div class="orders-container" *ngIf="orders.length > 0">
+  <div *ngFor="let order of orders" class="order-card">
+    <img [src]="order.image" alt="{{ order.name }}" class="order-card-img" />
+    <div class="order-card-body">
+      <h3 class="order-card-name">{{ order.name }}</h3>
+      <p class="order-card-desc">{{ order.description }}</p>
+      <p class="order-card-price">₹{{ order.price }}</p>
+    </div>
+  </div>
+</div>

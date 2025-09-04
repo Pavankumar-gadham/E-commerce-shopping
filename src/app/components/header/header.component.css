@@ -1,0 +1,189 @@
+/* Navbar container */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(120deg, #ffebe8 70%, #ffd9d5 100%);
+  padding: 12px 28px;
+  box-shadow: 0 4px 14px 0 rgba(179,58,58,0.13);
+  border-radius: 0 0 22px 22px;
+  font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+  position: relative;
+  z-index: 110;
+}
+
+/* Logo */
+.logo img {
+  height: 62px;
+  object-fit: contain;
+  cursor: pointer;
+  border-radius: 10px;
+  border: 0.2px solid black;
+  filter: drop-shadow(0 2px 8px #b3363629);
+  transition: transform 0.3s ease;
+  animation: popIn 0.9s cubic-bezier(.66,0,.34,1.09);
+}
+.logo img:hover {
+  transform: scale(1.14) rotate(-1.5deg);
+}
+
+/* Hamburger menu for small screens */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: space-around;
+  width: 28px;
+  height: 22px;
+  cursor: pointer;
+  z-index: 115;
+}
+.hamburger span {
+  width: 100%;
+  height: 3.5px;
+  background: #b33a3a;
+  border-radius: 3px;
+  transition: background 0.32s, transform 0.42s;
+}
+.hamburger:hover span {
+  background: #db6565;
+}
+
+/* Hamburger animation when active */
+.nav-links.active ~ .hamburger span:nth-child(1) {
+  transform: translateY(10px) rotate(45deg);
+  background: #db3a3a;
+}
+.nav-links.active ~ .hamburger span:nth-child(2) {
+  opacity: 0;
+}
+.nav-links.active ~ .hamburger span:nth-child(3) {
+  transform: translateY(-10px) rotate(-45deg);
+  background: #db3a3a;
+}
+
+/* Navigation links container */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 26px;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  transition: max-height 0.42s ease, opacity 0.34s ease;
+}
+
+/* Navigation links on desktop */
+.nav-links li a,
+.nav-links li button.auth-btn {
+  font-size: 1.08rem;
+  color: #b33a3a;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 9px 13px;
+  border-radius: 28px;
+  outline-offset: 3px;
+  transition:
+    background 0.22s,
+    color 0.22s,
+    box-shadow 0.18s,
+    transform 0.23s;
+  cursor: pointer;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-links li a:hover,
+.nav-links li a:focus,
+.nav-links li button.auth-btn:hover,
+.nav-links li button.auth-btn:focus {
+  background: #db3a3a;
+  color: #fff;
+  box-shadow: 0 6px 22px 0 rgba(179,58,58,0.22);
+  transform: translateY(-3px) scale(1.07);
+  outline: none;
+}
+
+/* Icon link badges */
+.icon-link {
+  position: relative;
+  padding-right: 18px;
+  user-select: none;
+}
+.icon-link i {
+  font-size: 1.26em;
+  line-height: 1;
+}
+.badge {
+  position: absolute;
+  top: -8px;
+  right: 1px;
+  background: linear-gradient(90deg, #db3a3a, #b33a3a);
+  color: white;
+  font-size: 0.8rem;
+  font-weight: bold;
+  padding: 1px 7px;
+  border-radius: 19px;
+  box-shadow: 0 2px 7px #b33a3a88;
+  animation: badgeBounce 1.3s infinite;
+}
+
+/* Responsive mobile menu (hidden by default) */
+@media (max-width: 850px) {
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 68px;
+    right: 0;
+    height: calc(100vh - 68px);
+    width: 250px;
+    background: linear-gradient(110deg, #ffd9d5 83%, #ffebeb 100%);
+    flex-direction: column;
+    gap: 18px;
+    padding-top: 20px;
+    box-shadow: -2px 0 14px rgba(179,58,58,0.14);
+    border-radius: 0 0 0 22px;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition:
+      max-height 0.38s cubic-bezier(.15,.84,.54,1.34),
+      opacity 0.3s ease;
+  }
+
+  .nav-links.active {
+    max-height: 600px;
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .nav-links li a,
+  .nav-links li button.auth-btn {
+    font-size: 1.15rem;
+    padding: 14px 22px;
+    width: 100%;
+    border-radius: 0;
+    justify-content: flex-start;
+  }
+
+  .icon-link {
+    padding-right: 22px;
+  }
+}
+
+/* Badge bounce animation */
+@keyframes badgeBounce {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.14); }
+}
+
+/* Logo pop in */
+@keyframes popIn {
+  0% { opacity: 0; transform: scale(0.7) translateY(-16px);}
+  80% { opacity: 1; transform: scale(1.06);}
+  100% { opacity: 1; transform: scale(1);}
+}

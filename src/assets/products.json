@@ -1,0 +1,42 @@
+[
+  { "id": 1, "image":"assets/images/men1.jpg", "name": "T-shirt", "description": "Soft cotton tee, perfect for everyday casual wear.", "category": "men", "price": 249 },
+  { "id": 2, "image":"assets/images/men2.jpg", "name": "Striped-Shirt(brown)", "description": "Durable shirt with a modern slim-fit style.", "category": "men", "price": 499 },
+  { "id": 3, "image":"assets/images/men3.jpg", "name": "Black Shirt", "description": "Crisp shirt for office or formal occasions.", "category": "men", "price": 570 },
+  { "id": 4, "image":"assets/images/men4.jpg", "name": "White Shirt", "description": "White good looking shirt with pure cotton wearable.", "category": "men", "price": 800 },
+  { "id": 5, "image":"assets/images/men5.jpg", "name": "Kurta", "description": "Traditional kurta with a modern touch.", "category": "men", "price": 1399 },
+  { "id": 6, "image":"assets/images/men6.jpg", "name": "New Kurta(Green)", "description": "Stylish kurta with a modern look.", "category": "men", "price": 1200 },
+  { "id": 7, "image":"assets/images/men7.jpg", "name": "Pant(Black)", "description": "Confortable cotton pant with a modern style.", "category": "men", "price": 1500 },
+  { "id": 8, "image":"assets/images/men8.jpg", "name": "Cargo Pant", "description": "Mens Casual Joggers Pants Chino Cargo Pants Straight Leg Pants.", "category": "men", "price": 800 },
+  { "id": 9, "image":"assets/images/men9.jpg", "name": "T-shirt", "description": "Short Sleeve, Fitted Style, Soft Cotton-Poly Blend, Tag-Free Comfort.", "category": "men", "price": 500 },
+  { "id": 10, "image":"assets/images/men10.jpg", "name": "Shirt(Pink)", "description": "Authentics Men's Long Sleeve Classic Woven Shirt.", "category": "men", "price": 1200 },
+  { "id": 11, "image":"assets/images/men11.jpeg", "name": "Half Floral-Shirt", "description": "Free Short Sleeve Button Down Tropical Floral Beach Vacation Shirt.", "category": "men", "price": 1500 },
+  { "id": 12, "image":"assets/images/men12.jpg", "name": "Formal-Shirt", "description": "Men's Regular-Fit, long-sleeve Button-Down Chambray Shirt.", "category": "men", "price": 800 },
+
+  { "id": 13, "image":"assets/images/women1.jpg", "name": "Kurti(Yellow)", "description": "Traditional Cotton Print Kurta Office Short Kurti Tops Tunics for Women.", "category": "women", "price": 500 },
+  { "id": 14, "image":"assets/images/women2.jpg", "name": "Modern Kurti(Blue)", "description": "Chanderi Modal Butti Kurta with Stretchable Leggings & Organza Dupatta Set.", "category": "women", "price": 1200 },
+  { "id": 15, "image":"assets/images/women3.jpg", "name": "Traditional Kurti", "description": "Fashionable Chikan Handikraft Elegant Cotton Chikankari Embroidered Kurti .", "category": "women", "price": 1500 },
+  { "id": 16, "image":"assets/images/women4.jpg", "name": "Patiyala Suit", "description": "Women's Cotton Printed Readymade Salwar Suit.", "category": "women", "price": 800 },
+  { "id": 17, "image":"assets/images/women5.jpg", "name": "Patiyhala", "description": "Soft Blend Cotton Printed Embroidered Salwar Kameez Suit with Chiffon Dupatta.", "category": "women", "price": 500 },
+  { "id": 18, "image":"assets/images/women6.jpg", "name": "Saree(Black)", "description": "Ready to wear Pre draped Prestitched readymade Parywear saree with Unstitch Blouse.", "category": "women", "price": 1200 },
+  { "id": 19, "image":"assets/images/women7.jpg", "name": "Saree Women", "description": " Women's Kanjivaram Banarasi Art Silk Saree with Blouse Piece.", "category": "women", "price": 1500 },
+  { "id": 20, "image":"assets/images/women8.jpg", "name": "Indian Saree", "description": "Indian Saree Fancy Wedding saree Party Wear sari & Blouse Piece.", "category": "women", "price": 800 },
+  { "id": 21, "image":"assets/images/women9.jpg", "name": "Saree with Blouse", "description": "Handloom Cotton Saree Collection – Traditional Elegance with Modern Charm.", "category": "women", "price": 500 },
+  { "id": 22, "image":"assets/images/women10.jpg", "name": "Traditional Saree", "description": "Striped Indian Handloom Ethnic Cotton Saree With Tassels Unstitched Blouse Piece.", "category": "women", "price": 1200 },
+  { "id": 23, "image":"assets/images/women11.jpg", "name": "Western for Women", "description": "Western Shirts for Women Cotton Long Sleeve Shirts with Snap Buttons ", "category": "women", "price": 1500 },
+  { "id": 24, "image":"assets/images/women12.jpg", "name": "Shirt for Women", "description": "Shirts for Women Wrinkle Free Long Sleeve Collared Dress Blouses Slim Fit .", "category": "women", "price": 800 },
+
+  { "id": 25, "image":"assets/images/kids1.jpg", "name": "Gown for Kids", "description": "Lace Bandage Dress Elegant Sweet Print Casual Dress.", "category": "kids", "price": 500 },
+  { "id": 26, "image":"assets/images/kids2.jpeg", "name": "Frok", "description": "Princess Girls Dress for Wedding Birthday Party .", "category": "kids", "price": 1200 },
+  { "id": 27, "image":"assets/images/kids3.jpg", "name": "Short", "description": "Toast Boys' Short Sleeve Oxford Dress Shirt.", "category": "kids", "price": 1500 },
+  { "id": 28, "image":"assets/images/kids4.jpg", "name": "T-Shirt", "description": "Boys' Short Sleeve Pique Polo Uniform T-Shirt.", "category": "kids", "price": 800 },
+  { "id": 29, "image":"assets/images/kids5.jpg", "name": "Kurta for Kids", "description": "Kid's Indian Clothing Traditional Wear Silk Kurta.", "category": "kids", "price": 500 },
+  { "id": 30, "image":"assets/images/kids6.jpg", "name": "T-Shirt", "description": "Girls Pleated T Shirts Kids Summer Short Sleeve Fashion.", "category": "kids", "price": 1200 },
+  { "id": 31, "image":"assets/images/kids7.jpg", "name": "T-Shirts Combo", "description": "Boys Cotton T-Shirts Kids Toddler Tshirts Tees Clothes Summer Tops.", "category": "kids", "price": 1500 },
+  { "id": 32, "image":"assets/images/kids8.jpg", "name": "T-Shirts Combo", "description": "T-Shirts Kids Toddler Tshirts Tees Clothes Summer Tops.", "category": "kids", "price": 800 },
+  { "id": 33, "image":"assets/images/kids9.jpg", "name": "T-Shirts Pack of 2", "description": "Boys Short Sleeve Crewneck Kids T-Shirts Top.", "category": "kids", "price": 500 },
+  { "id": 34, "image":"assets/images/kids10.jpg", "name": "T-Shirt Printed", "description": "Short Sleeve Swim Shirt Graphic Tees .", "category": "kids", "price": 1200 },
+  { "id": 35, "image":"assets/images/kids11.jpg", "name": "Boys T-Shirt", "description": "Stylish Short Sleeve Swim Shirt Graphic Tees .", "category": "kids", "price": 1500 },
+  { "id": 36, "image":"assets/images/kids12.jpg", "name": "Stylish-Tee", "description": "Hoodie Type Printed Short Sleeve Swim Shirt Graphic Tees .", "category": "kids", "price": 800 }
+
+
+]
